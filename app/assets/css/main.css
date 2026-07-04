@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* ตั้งค่า Body Font */
+  body {
+    @apply font-body text-[16px] leading-[1.6] text-gray-800 bg-gray-50;
+  }
+  
+  /* ตั้งค่า Headings Font พื้นฐาน */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading leading-[1.2] text-primary;
+  }
+  
+  /* ตั้งค่าขนาดเฉพาะของแต่ละ H */
+  h1 {
+    @apply text-[42px] font-bold; /* Weight 700 */
+  }
+  
+  h2 {
+    @apply text-[32px] font-semibold; /* Weight 600 */
+  }
+  
+  h3 {
+    @apply text-[26px] font-semibold; /* Weight 600 */
+  }
+}
